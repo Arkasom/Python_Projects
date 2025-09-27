@@ -1,0 +1,30 @@
+# Virtual environment
+virEnv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (secrets like API keys, passwords)
+.env
+*.env
+
+# System files
+.DS_store
+Thumbs.db
+
+# Logs
+*.log
+*.tmp
+
+# IDE settings (optional but common)
+.vscode/
+.idea/
+
+# Output
+*.csv
+*.json
+*.txt
+*.xlsx
