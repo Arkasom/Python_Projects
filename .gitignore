@@ -26,5 +26,5 @@ Thumbs.db
 # Output
 *.csv
 *.json
-*.txt
+#*.txt
 *.xlsx
